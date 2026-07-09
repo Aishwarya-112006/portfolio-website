@@ -165,7 +165,7 @@ const Experience = () => {
     <section className="experience" id="experience" ref={sectionRef}>
       {/* ── Section Header ── */}
       <div className="exp-header" ref={headingRef}>
-        <span className="exp-label">Experience</span>
+        <span className="exp-label">Experience & Achievements</span>
         <div className="exp-accent-line" ref={accentLineRef} />
         <p className="exp-subtitle">Where I've contributed and grown as an engineer</p>
       </div>
@@ -206,8 +206,8 @@ const Experience = () => {
                   <div className="exp-card-top">
                     <span className="exp-period">{exp.period}</span>
                     <div className="exp-card-badge">
-                      {index === 0 ? '● Recent' : '● Past'}
-                    </div>
+                    ● {exp.badge || (index === 0 ? "Recent" : "Experience")}
+                  </div>
                   </div>
 
                   <h3 className="exp-role">{exp.role}</h3>

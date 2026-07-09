@@ -51,6 +51,37 @@ const iconMap = {
       <line x1="12" y1="22.08" x2="12" y2="12" />
     </svg>
   ),
+  server: (color) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke={color}
+    strokeWidth="1.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <rect x="3" y="4" width="18" height="6" rx="2" />
+    <rect x="3" y="14" width="18" height="6" rx="2" />
+    <circle cx="7" cy="7" r="1" fill={color} />
+    <circle cx="7" cy="17" r="1" fill={color} />
+    <line x1="11" y1="7" x2="17" y2="7" />
+    <line x1="11" y1="17" x2="17" y2="17" />
+  </svg>
+),
+learning: (color) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke={color}
+    strokeWidth="1.5"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <path d="M2 9l10-5 10 5-10 5-10-5z"/>
+    <path d="M6 11v5c0 2 3 4 6 4s6-2 6-4v-5"/>
+    <path d="M22 9v6"/>
+  </svg>
+)
 };
 
 const WhatIDo = () => {

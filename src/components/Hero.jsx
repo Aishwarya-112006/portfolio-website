@@ -237,7 +237,7 @@ const Hero = () => {
               {titleParts[0]?.trim()}
             </h2>
             <h2 className="hero-title-line hero-title-line--accent">
-              &amp; {titleParts[1]?.trim()}
+              {titleParts[1]?.trim()}
             </h2>
             <div className="hero-title-decoration" />
           </div>
@@ -258,7 +258,7 @@ const Hero = () => {
                 </defs>
                 <text>
                   <textPath href="#heroCirclePath" startOffset="0%" textLength="940" lengthAdjust="spacing">
-                    TECH CONTENT CREATOR ✦ IITIAN ✦ SOFTWARE ENGINEER ✦ 
+                    FULL STACK DEVELOPER ✦ JAVA PROGRAMMER ✦ REACT DEVELOPER ✦ JAVASCRIPT ENTHUSIAST ✦ NODE.JS DEVELOPER ✦ FRONTEND ENGINEER ✦
                   </textPath>
                 </text>
               </svg>
@@ -282,12 +282,12 @@ const Hero = () => {
             <p className="hero-bio">{personal.description}</p>
             <div className="hero-bio-stats">
               <div className="hero-stat">
-                <span className="hero-stat-number">40+</span>
-                <span className="hero-stat-label">Microservices</span>
+                <span className="hero-stat-number">10+</span>
+                <span className="hero-stat-label">Projects</span>
               </div>
               <div className="hero-stat">
-                <span className="hero-stat-number">10.8K</span>
-                <span className="hero-stat-label">Followers</span>
+                <span className="hero-stat-number">150+</span>
+                <span className="hero-stat-label">DSA Problems </span>
               </div>
             </div>
           </div>

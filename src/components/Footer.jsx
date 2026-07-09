@@ -38,7 +38,7 @@ const Footer = () => {
       <div className="footer-bottom">
         <div className="footer-bottom-item footer-bottom-item--logo">
           <div className="footer-monogram" data-cursor="pointer">
-            <svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg width="40" height="40" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/png">
               <rect width="32" height="32" rx="8" fill="var(--text-primary)" />
               <text 
                 x="50%" 
@@ -50,13 +50,13 @@ const Footer = () => {
                 fontSize="15" 
                 fill="var(--accent)"
               >
-                SJ
+                AS
               </text>
             </svg>
           </div>
         </div>
         <div className="footer-bottom-item footer-bottom-item--name">
-          SHYAMAL JOSHI
+          Aishwarya Singh
         </div>
         <div className="footer-bottom-item footer-bottom-item--rights">
           &copy; 2026 ALL RIGHTS RESERVED
