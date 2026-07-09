@@ -265,7 +265,7 @@ const Hero = () => {
 
               <img
                 ref={photoRef}
-                src={personal.photo}
+                src="/portfolio-website/images/profile-pic/profile.png"
                 alt={`${personal.name} ${personal.lastName}`}
                 className="hero-photo"
               />
