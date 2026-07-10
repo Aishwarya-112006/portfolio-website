@@ -230,7 +230,7 @@ const Contact = () => {
       {/* ── Conversational Single-line Composer ── */}
       <div className="contact-composer-container" ref={composerRef}>
         <div className="contact-composer-label">
-          <span>►</span> DROP A MESSAGE IF YOU VIBE
+          <span>►</span> LET'S BUILD SOMETHING TOGETHER
         </div>
 
         {step < 3 ? (
@@ -302,10 +302,12 @@ const Contact = () => {
                 <polyline points="20 6 9 17 4 12"></polyline>
               </svg>
             </div>
-            <h4 className="success-title">Message Sent Successfully!</h4>
-            <p className="success-desc">
-              Thank you, {formData.name}. Shyamal will get back to you at {formData.email} soon.
-            </p>
+           <h4 className="success-title">Message Sent Successfully!</h4>
+
+           <p className="success-desc">
+              Thank you, <strong>{formData.name}</strong>! I have received your message and I'll get back to you soon at{" "}
+              <strong>{formData.email}</strong>.
+           </p>
             <button className="success-reset-btn" onClick={restartForm} data-cursor="pointer">
               Send another message
             </button>
