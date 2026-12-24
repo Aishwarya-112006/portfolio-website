@@ -257,15 +257,20 @@ const Hero = () => {
                   />
                 </defs>
                 <text>
-                  <textPath href="#heroCirclePath" startOffset="0%" textLength="940" lengthAdjust="spacing">
-                    FULL STACK DEVELOPER ✦ JAVA PROGRAMMER ✦ REACT DEVELOPER ✦ JAVASCRIPT ENTHUSIAST ✦ NODE.JS DEVELOPER ✦ FRONTEND ENGINEER ✦
-                  </textPath>
+                  <textPath
+  href="#heroCirclePath"
+  startOffset="0%"
+  textLength="900"
+  lengthAdjust="spacing"
+>
+  SOFTWARE DEVELOPER ✦ FULL-STACK DEVELOPER ✦ JAVA PROGRAMMER ✦
+</textPath>
                 </text>
               </svg>
 
               <img
                 ref={photoRef}
-                src=  {personal.photo}
+                src={personal.photo}
                 alt={`${personal.name} ${personal.lastName}`}
                 className="hero-photo"
               />
@@ -286,7 +291,7 @@ const Hero = () => {
                 <span className="hero-stat-label">Projects</span>
               </div>
               <div className="hero-stat">
-                <span className="hero-stat-number">150+</span>
+                <span className="hero-stat-number">250+</span>
                 <span className="hero-stat-label">DSA Problems </span>
               </div>
             </div>
