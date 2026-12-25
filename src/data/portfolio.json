@@ -1,17 +1,19 @@
+
 {
   "personal": {
-    "name": "Aishwarya ",
+    "name": "Aishwarya",
     "lastName": "Singh",
-    "title": "Software Developer | ML Enthusiast | Full-Stack Developer",
-    "subtitle": "Aspiring Software Developer |  Full-Stack Developer | ML Practitioner",
-    "tagline": "Building intelligent software solutions with Java, Machine Learning, React, and modern web technologies.",
-    "bio": "Hi, I'm Aishwarya Singh, a B.Tech Computer Science student at IILM University with a passion for software development, artificial intelligence, and cloud technologies. I love building projects that solve practical problems while continuously improving my programming and problem-solving skills.",
-    "description": "I am a Computer Science undergraduate passionate about software engineering, machine learning, and full-stack development. I enjoy solving challenging algorithmic problems, building intelligent applications, and continuously exploring modern technologies to create impactful real-world solutions.",
-    "email": "demo@gmail.com",
-    "phone": "+91-010101010101",
+    "title": "Software Developer | AI/ML Enthusiast",
+    "subtitle": "Computer Science Undergraduate | Software Development & Machine Learning",
+    "tagline": "Building practical software solutions through full-stack development, machine learning, and problem solving.",
+    "bio": "Hi, I'm Aishwarya Singh, a Computer Science undergraduate at IILM University, Greater Noida. I'm passionate about software engineering, artificial intelligence, machine learning, and building technology-driven solutions to real-world problems. I enjoy developing full-stack applications, exploring intelligent systems, and strengthening my problem-solving skills.",
+    "description": "I am a Computer Science undergraduate passionate about software engineering, machine learning, and full-stack development. I enjoy solving challenging algorithmic problems, building intelligent applications, exploring cybersecurity, and continuously learning modern technologies to create impactful real-world solutions.",
+    "email": "aishwary1098@gmail.com",
+    "phone": "+91 8604894743",
     "photo": "/images/profile-pic/profile.png",
     "resumeLink": "/Aishwarya_Singh_Resume.pdf"
   },
+
   "social": [
     {
       "name": "GitHub",
@@ -40,285 +42,372 @@
       "icon": "email"
     }
   ],
+
   "techStack": [
-  "Java",
-  "Python",
-  "C++",
-  "JavaScript",
-  "React",
-  "Node.js",
-  "Express.js",
-  "Firebase",
-  "MongoDB",
-  "Git",
-  "GitHub",
-  "Tailwind CSS",
-  "REST APIs",
-  "Machine Learning",
-  "DSA",
-  "DBMS"
-],
-  "whatIDo": [
-  {
-    "title": "Full-Stack Development",
-    "description": "Building responsive web applications using React, Node.js, Express.js, Firebase, and MongoDB.",
-    "icon": "code",
-    "color": "#10b981"
-  },
-  {
-    "title": "Problem Solving",
-    "description": "Solved 150+ DSA problems on LeetCode and GeeksforGeeks while strengthening algorithms and data structures.",
-    "icon": "brain",
-    "color": "#3b82f6"
-  },
-  {
-    "title": "Machine Learning",
-    "description": "Exploring machine learning, computer vision, and AI by developing practical, real-world projects.",
-    "icon": "brain",
-    "color": "#8b5cf6"
-  },
-  {
-    "title": "Backend Development",
-    "description": "Developing secure REST APIs, authentication systems, and database-driven applications.",
-    "icon": "server",
-    "color": "#f59e0b"
-  },
-  {
-    "title": "Cloud & DevOps",
-    "description": "Learning AWS, Docker, Git, and deployment workflows to build scalable applications.",
-    "icon": "cloud",
-    "color": "#ef4444"
-  },
-  {
-    "title": "Continuous Learning",
-    "description": "Actively participating in hackathons, building projects, and learning modern technologies every day.",
-    "icon": "learning",
-    "color": "#06b6d4"
-  }
-],
-"experience": [
-  {
-    "role": "AI-ML Virtual Intern",
-    "company": "Google for Developers | AICTE EduSkills",
-    "period": "OCT 2025 — DEC 2025",
-    "highlights": [
-      "Successfully completed a 10-week AI & Machine Learning Virtual Internship under AICTE EduSkills.",
-      "Worked with Python, NumPy, Pandas, Scikit-learn and Jupyter Notebook for machine learning projects.",
-      "Built practical understanding of data preprocessing, feature engineering and model evaluation.",
-      "Gained hands-on experience with supervised learning algorithms and AI workflows.",
-      "Strengthened analytical and problem-solving skills through real-world AI use cases."
-    ]
-  },
-  {
-    "role": "Full-Stack Developer",
-    "company": "Personal Projects & Hackathons",
-    "period": "2025 — PRESENT",
-    "highlights": [
-      "Built StartupLens AI, an AI-powered startup validation platform using React.js, Node.js, Express.js and MongoDB.",
-      "Developed responsive full-stack web applications with REST APIs and modern UI/UX.",
-      "Participated in Synaptix Frontier AI Hack (IIT Madras), Code Slayer 2K25 (NIT Delhi) and Reverse Pitch Innovation Challenge.",
-      "Used Git and GitHub for version control, collaboration and project management.",
-      "Continuously improving backend development, React ecosystem and cloud technologies."
-    ]
-  },
-  {
-    "role": "Competitive Programmer & AI Enthusiast",
-    "company": "LeetCode • GeeksforGeeks • Certifications",
-    "period": "2024 — PRESENT",
-    "highlights": [
-      "Solved 150+ Data Structures & Algorithms problems using Java.",
-      "Maintaining a CGPA of 9.25 across four semesters of B.Tech Computer Science.",
-      "Earned Artificial Intelligence Fundamentals (CAIF) and AI-ML Virtual Internship certifications.",
-      "Actively learning Machine Learning, Backend Development, Cloud Computing and System Design.",
-      "Regular participant in coding contests, hackathons and technical competitions."
-    ]
-  }
-
-
-  ],
-  "projects": [
-  {
-  "title": "ShopPilot",
-  "type": "AI-Powered E-Commerce Assistant",
-  "description": "Developed an AI-powered e-commerce platform that helps users discover products through intelligent search, personalized recommendations and smart inventory insights. Built a modern full-stack application with responsive UI, secure authentication and scalable backend architecture to enhance the online shopping experience.",
-  "tech": [
-    "React.js",
-    "Node.js",
-    "Express.js",
-    "MongoDB",
-    "JavaScript",
-    "Tailwind CSS",
-    "REST API",
-    "AI"
-  ],
-  "github": "https://github.com/Aishwarya-112006/shoppilot.git",
-  "live": "",
-  "color": "#3b82f6"
-},
- {
-  "title": "Blockchain-Based Secure File Sharing System",
-  "type": "Blockchain Security Project",
-  "description": "Built a decentralized file sharing platform leveraging Ethereum smart contracts and IPFS for secure document storage. Integrated MetaMask wallet authentication, AES encryption, and blockchain-based ownership verification to provide tamper-proof, transparent, and privacy-focused file sharing.",
-  "tech": [
-    "React.js",
-    "Node.js",
-    "Express.js",
-    "Solidity",
-    "Ethereum",
-    "IPFS",
-    "MetaMask",
-    "Web3.js",
-    "MongoDB"
-  ],
-  "github": "https://github.com/Aishwarya-112006/Blockchain_based_file_sharing_system.git",
-  "live": "",
-  "color": "#10b981"
-},
-  {
-    "title": "Portfolio Website",
-    "type": "Personal Portfolio",
-    "description": "Designed and developed a modern animated portfolio website showcasing projects, technical skills, certifications and achievements. Implemented GSAP animations, responsive layouts and dynamic content using React.",
-    "tech": [
-      "React.js",
-      "Vite",
-      "GSAP",
-      "CSS3",
-      "JavaScript"
-    ],
-    "github": "https://github.com/Aishwarya-112006/portfolio-website.git",
-    "live": "",
-    "color": "#8b5cf6"
-  },
-  {
-    "title": "UniBot",
-    "type": "AI Educational Chatbot",
-    "description": "Developed an AI-powered multilingual educational chatbot to assist students with academic queries. Integrated NLP-based conversational capabilities and designed an intuitive user interface for improved accessibility.",
-    "tech": [
-      "Python",
-      "Rasa",
-      "React.js",
-      "Firebase",
-      "NLP"
-    ],
-    "github": "https://github.com/Aishwarya-112006/UNIBOT.git",
-    "live": "",
-    "color": "#f59e0b"
-  },
-  {
-    "title": "Carbon Emission Calculator",
-    "type": "Database Management System Project",
-    "description": "Built a web application to estimate carbon emissions based on transportation, electricity and fuel consumption. Designed an optimized database schema and implemented data visualization for emission analysis.",
-    "tech": [
-      "MySQL",
-      "DBMS",
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "github": "https://github.com/Aishwarya-112006/Carbon_emission_calculator.git",
-    "live": "",
-    "color": "#ef4444"
-  },
-  {
-  "title": "House Price Prediction using Machine Learning",
-  "type": "Machine Learning Project",
-  "description": "Developed a machine learning model to predict residential property prices based on features such as location, area, number of bedrooms, bathrooms, and other property attributes. Performed data preprocessing, feature engineering, exploratory data analysis (EDA), and trained multiple regression models to improve prediction accuracy. Evaluated model performance using metrics like R² Score, MAE, and RMSE, and selected the best-performing model for deployment.",
-  "tech": [
+    "Java",
     "Python",
-    "Pandas",
-    "NumPy",
-    "Scikit-learn",
-    "Matplotlib",
-    "Seaborn",
-    "Jupyter Notebook",
-    "Machine Learning"
+    "C++",
+    "JavaScript",
+    "React.js",
+    "Node.js",
+    "Express.js",
+    "FastAPI",
+    "MongoDB",
+    "Supabase",
+    "MySQL",
+    "Git",
+    "GitHub",
+    "Docker",
+    "Tailwind CSS",
+    "REST APIs",
+    "Machine Learning",
+    "DSA",
+    "Blockchain"
   ],
-  "github": "https://github.com/Aishwarya-112006/House-Price-Prediction.git",
-  "live": "",
-  "color": "#8b5cf6"
-}
+
+  "whatIDo": [
+    {
+      "title": "Full-Stack Development",
+      "description": "Building responsive and functional web applications using React, Node.js, Express.js, FastAPI, MongoDB, and modern frontend technologies.",
+      "icon": "code",
+      "color": "#10b981"
+    },
+    {
+      "title": "Problem Solving",
+      "description": "Solved 250+ Data Structures and Algorithms problems using Java on LeetCode and GeeksforGeeks, strengthening algorithmic thinking and problem-solving skills.",
+      "icon": "brain",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "Machine Learning & AI",
+      "description": "Developing intelligent applications using Python, Pandas, NumPy, Scikit-learn, and machine learning techniques for real-world problem solving.",
+      "icon": "brain",
+      "color": "#8b5cf6"
+    },
+    {
+      "title": "Backend Development",
+      "description": "Building REST APIs, backend services, data processing pipelines, and database-driven applications using FastAPI, Node.js, and Express.js.",
+      "icon": "server",
+      "color": "#f59e0b"
+    },
+    {
+      "title": "Cybersecurity & Blockchain",
+      "description": "Exploring secure application architecture, blockchain-based file sharing, encryption, authorization policies, and distributed systems.",
+      "icon": "shield",
+      "color": "#ef4444"
+    },
+    {
+      "title": "Cloud & DevOps",
+      "description": "Working with Docker, Git, GitHub, Vercel, and cloud technologies while learning scalable application deployment and infrastructure.",
+      "icon": "cloud",
+      "color": "#06b6d4"
+    }
+  ],
+
+  "experience": [
+    {
+      "role": "AI-ML Virtual Intern",
+      "company": "Google for Developers | AICTE EduSkills",
+      "period": "OCT 2025 — DEC 2025",
+      "highlights": [
+        "Successfully completed a 10-week AI and Machine Learning Virtual Internship under the AICTE EduSkills program.",
+        "Worked with Python, NumPy, Pandas, Scikit-learn, and Jupyter Notebook.",
+        "Developed practical understanding of data preprocessing, feature engineering, and model evaluation.",
+        "Explored supervised machine learning algorithms and AI workflows.",
+        "Strengthened analytical and problem-solving skills through practical learning activities."
+      ]
+    },
+    {
+      "role": "Software Developer & Project Builder",
+      "company": "Personal Projects & Hackathons",
+      "period": "2025 — PRESENT",
+      "highlights": [
+        "Developed SwasthyaDhrishti, a Digital Health Twin platform using React, FastAPI, Python, and NHANES datasets.",
+        "Built SentinelMesh AI, a security prototype integrating FastAPI, Open Policy Agent, Docker, and hash-chained audit logging.",
+        "Developed full-stack applications involving REST APIs, database integration, and responsive user interfaces.",
+        "Worked on blockchain-based secure file sharing and machine learning recommendation systems.",
+        "Participated in technical competitions, collaborative projects, and hackathons."
+      ]
+    },
+    {
+      "role": "Competitive Programmer & Technology Enthusiast",
+      "company": "LeetCode | GeeksforGeeks | GitHub",
+      "period": "2024 — PRESENT",
+      "highlights": [
+        "Solved 250+ Data Structures and Algorithms problems using Java.",
+        "Practicing arrays, strings, linked lists, trees, recursion, sorting, and other algorithmic concepts.",
+        "Maintaining a CGPA of 8.9/10 in B.Tech Computer Science and Engineering.",
+        "Continuously exploring Machine Learning, Backend Development, Cloud Computing, and System Design.",
+        "Building practical projects to strengthen software engineering fundamentals."
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "title": "SwasthyaDhrishti",
+      "type": "Digital Health Twin for Personalized Health Monitoring",
+      "description": "Developed a data-driven Digital Health Twin platform designed to create participant-level health profiles and support personalized health risk analysis. Integrated seven NHANES datasets into a unified dataset containing 11,933 participants and 73 variables. Implemented data preprocessing, missing-value analysis, feature auditing, and health-related data analysis. Designed a modular full-stack architecture using React and FastAPI.",
+      "tech": [
+        "Python",
+        "React.js",
+        "FastAPI",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "NHANES",
+        "Supabase",
+        "REST API"
+      ],
+      "github": "https://github.com/Aishwarya-112006/Digital-health-twin-for-personalized-health-monitoring",
+      "live": "https://frontend-git-happens1.vercel.app",
+      "color": "#3b82f6"
+    },
+    {
+      "title": "SentinelMesh AI",
+      "type": "AI Security & Policy Enforcement Platform",
+      "description": "Developed a security-focused prototype integrating a FastAPI gateway, Open Policy Agent (OPA), and a tamper-evident hash-chained audit ledger. Implemented policy-based authorization for protected operations, request enforcement, and audit verification. Containerized the prototype using Docker to demonstrate modular security architecture and controlled API access.",
+      "tech": [
+        "Python",
+        "FastAPI",
+        "Open Policy Agent",
+        "Docker",
+        "Nginx",
+        "REST API",
+        "Security Engineering"
+      ],
+      "github": "https://github.com/Aishwarya-112006/SentinelMeshAI_git_happens_hack_in_hills",
+      "live": "sentinelmesh-ai.vercel.app",
+      "color": "#ef4444"
+    },
+    {
+      "title": "Netflix AI Recommender",
+      "type": "Content-Based Movie & TV Show Recommendation System",
+      "description": "Built an interactive recommendation application using a dataset of more than 8,800 movies and TV shows. Implemented content-based filtering with cosine similarity to recommend titles based on user-selected content. Integrated the TMDB API to retrieve movie posters and improve the recommendation experience. Built the application using Python and Streamlit.",
+      "tech": [
+        "Python",
+        "Streamlit",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Cosine Similarity",
+        "TMDB API"
+      ],
+      "github": "https://github.com/Aishwarya-112006/NETFLIX-AI-RECOMMENDER.git",
+      "live": "https://netflix-ai-recommender-hrgjfbb5m6htf59wbjlsei.streamlit.app/",
+      "color": "#e50914"
+    },
+    {
+      "title": "ShopPilot",
+      "type": "Full-Stack E-Commerce Management Platform",
+      "description": "Developed a full-stack e-commerce application with product management, CRUD operations, analytics, and CSV export functionality. Built a responsive user interface and backend services to support inventory management and data-driven product insights.",
+      "tech": [
+        "React.js",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Tailwind CSS",
+        "Recharts",
+        "REST API"
+      ],
+      "github": "https://github.com/Aishwarya-112006/shoppilot",
+      "live": "https://shoppilot-ai-alpha.vercel.app",
+      "color": "#10b981"
+    },
+    {
+      "title": "Blockchain-Based Secure File Sharing System",
+      "type": "Blockchain & Decentralized Security Project",
+      "description": "Built a decentralized file-sharing system using Ethereum smart contracts and IPFS for secure document storage. Integrated MetaMask authentication, AES encryption, and blockchain-based ownership verification. Designed the architecture to support confidentiality, integrity, access management, and transparent file-sharing operations.",
+      "tech": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "Solidity",
+        "Ethereum",
+        "IPFS",
+        "MetaMask",
+        "Web3.js",
+        "MongoDB",
+        "AES Encryption",
+        "SHA-256"
+      ],
+      "github": "https://github.com/Aishwarya-112006/Blockchain_based_file_sharing_system",
+      "live": "",
+      "color": "#8b5cf6"
+    },
+    {
+      "title": "Portfolio Website",
+      "type": "Personal Portfolio & Developer Dashboard",
+      "description": "Designed and developed a responsive animated portfolio to showcase my academic journey, technical skills, projects, certifications, and achievements. Built using React and Vite with GSAP animations and custom CSS. Deployed on Vercel with source code maintained on GitHub.",
+      "tech": [
+        "React.js",
+        "Vite",
+        "JavaScript",
+        "GSAP",
+        "ScrollTrigger",
+        "CSS3",
+        "GitHub",
+        "Vercel"
+      ],
+      "github": "https://github.com/Aishwarya-112006/portfolio-website",
+      "live": "https://portfolio-website-gamma-two-18.vercel.app/",
+      "color": "#06b6d4"
+    }
     
-  
-],
-"education": [
-  {
-    "degree": "Bachelor of Technology (B.Tech)",
-    "institution": "IILM University, Greater Noida",
-    "year": "2024-2028",
-    "score": "CGPA: 9.25 / 10",
-    "description": "Pursuing B.Tech in Computer Science & Engineering with a strong academic record. Building expertise in Data Structures & Algorithms, Artificial Intelligence, Machine Learning, Cloud Computing, Full-Stack Development, Database Management Systems, Operating Systems, and Computer Networks."
-  },
-  {
-    "degree": "Senior Secondary (Class XII)",
-    "institution": "CBSE Board",
-    "year": "2024",
-    "score": "80%",
-    "description": "Completed higher secondary education with a focus on Physics, Chemistry, and Mathematics, establishing a solid foundation for engineering studies."
-  },
-  {
-    "degree": "Secondary School (Class X)",
-    "institution": "ICSE Board",
-    "year": "2022",
-    "score": "89%",
-    "description": "Completed secondary education while developing strong analytical thinking and problem-solving skills that laid the groundwork for a career in technology."
-  }
-],
+  ],
+
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B.Tech)",
+      "institution": "IILM University, Greater Noida",
+      "year": "2024-2028",
+      "score": "CGPA: 8.9 / 10",
+      "description": "Pursuing B.Tech in Computer Science and Engineering with a focus on Data Structures and Algorithms, Object-Oriented Programming, Operating Systems, Database Management Systems, Computer Networks, Artificial Intelligence, Machine Learning, and Cloud Computing."
+    },
+    {
+      "degree": "Senior Secondary (Class XII)",
+      "institution": "Sunbeam Public School",
+      "year": "2024",
+      "score": "80%",
+      "description": "Completed CBSE Class XII with Physics, Chemistry, and Mathematics."
+    },
+    {
+      "degree": "Secondary School (Class X)",
+      "institution": "St. Mary's School",
+      "year": "2022",
+      "score": "89%",
+      "description": "Completed ICSE Class X, developing a foundation in analytical thinking and problem-solving."
+    }
+  ],
+
   "certifications": [
-  {
-    "name": "AI-ML Virtual Internship",
-    "issuer": "Google for Developers & AICTE EduSkills",
-    "year": "2025",
-    "color": "#4285F4"
-  },
-  {
-    "name": "Artificial Intelligence Fundamentals (CAIF)",
-    "issuer": "Coursera",
-    "year": "2025",
-    "color": "#8B5CF6"
-  },
-  {
-    "name": "Career Essentials in Generative AI",
-    "issuer": "Microsoft & LinkedIn Learning",
-    "year": "2025",
-    "color": "#0078D4"
-  },
-  {
-    "name": "Introduction to Cloud Computing",
-    "issuer": "NPTL",
-    "year": "2025",
-    "color": "#0F62FE"
-  },
-  {
-    "name": "Git & GitHub",
-    "issuer": "Google ",
-    "year": "2025",
-    "color": "#F97316"
-  },
-  {
-    "name": "Java Programming",
-    "issuer": "Oracle Academy ",
-    "year": "2024",
-    "color": "#DC2626"
-  }
-],
+    {
+      "name": "Google AI-ML Virtual Internship",
+      "issuer": "Google for Developers & AICTE EduSkills",
+      "year": "2025",
+      "color": "#4285F4"
+    },
+    {
+      "name": "NPTEL - Cloud Computing",
+      "issuer": "NPTEL",
+      "year": "2025",
+      "color": "#0F62FE"
+    },
+    {
+      "name": "AWS Generative AI Learning Badge",
+      "issuer": "Amazon Web Services",
+      "year": "2025",
+      "color": "#FF9900"
+    },
+    {
+      "name": "Infosys Springboard - Internet of Things",
+      "issuer": "Infosys Springboard",
+      "year": "2025",
+      "color": "#007CC3"
+    },
+    {
+      "name": "Artificial Intelligence Fundamentals (CAIF)",
+      "issuer": "Coursera",
+      "year": "2025",
+      "color": "#8B5CF6"
+    },
+    {
+      "name": "Career Essentials in Generative AI",
+      "issuer": "Microsoft & LinkedIn Learning",
+      "year": "2025",
+      "color": "#0078D4"
+    },
+    {
+      "name": "Java Programming",
+      "issuer": "Oracle Academy",
+      "year": "2024",
+      "color": "#DC2626"
+    }
+  ],
+
   "achievements": [
   {
     "title": "Academic Excellence",
-    "description": "Maintaining a CGPA of 9.25/10 in B.Tech Computer Science & Engineering at IILM University."
+    "value": "8.9",
+    "description": "Maintaining a CGPA of 8.9/10 in B.Tech Computer Science and Engineering at IILM University."
   },
   {
     "title": "Competitive Programming",
-    "description": "Solved 150+ Data Structures and Algorithms problems on LeetCode and GeeksforGeeks, strengthening problem-solving and coding skills."
+    "value": "250+",
+    "description": "Solved 250+ Data Structures and Algorithms problems using Java on LeetCode and GeeksforGeeks."
+  },
+  {
+    "title": "Technical Projects",
+    "value": "10+",
+    "description": "Developed practical projects across full-stack development, machine learning, digital health analytics, blockchain security, and AI-powered applications."
+  },
+  {
+    "title": "Hackathons & Technical Participation",
+    "value": "3+",
+    "description": "Participated in technical competitions and hackathons, including Synaptix Frontier AI Hack, Code Slayer 2K25, and Reverse Pitch Innovation Challenge."
   }
-  
 ],
+
   "skills": {
-    "core": ["DBMS", "OOP", "Computer Networking", "OS", "DSA", "Machine Learning", "Deep Learning"],
-    "languages": ["C++", "Python", "JavaScript", "SQL"],
-    "tools": ["Git", "Docker", "Linux", "VS Code", "Kubernetes", "Jenkins"],
-    "monitoring": ["Prometheus", "Grafana", "Azure Monitor", "Application Insights"],
-    "web": ["HTML", "CSS", "JavaScript", "React.js", "Node.js", "Express.js"],
-    "cloud": ["AWS", "Azure", "EKS", "Azure Key Vault"],
-    "ml": ["TensorFlow", "scikit-learn", "Pandas", "NumPy", "Matplotlib", "Seaborn", "NLP", "LLM"]
+    "core": [
+      "Data Structures & Algorithms",
+      "Object-Oriented Programming",
+      "DBMS",
+      "Operating Systems",
+      "Computer Networks",
+      "Machine Learning",
+      "Deep Learning",
+      "Cryptography Basics"
+    ],
+    "languages": [
+      "Java",
+      "Python",
+      "C++",
+      "JavaScript",
+      "SQL",
+      "Solidity"
+    ],
+    "tools": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Linux",
+      "VS Code",
+      "Jupyter Notebook",
+      "Postman"
+    ],
+    "monitoring": [
+      "Prometheus",
+      "Grafana"
+    ],
+    "web": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "React.js",
+      "Node.js",
+      "Express.js",
+      "Tailwind CSS",
+      "REST APIs"
+    ],
+    "cloud": [
+      "AWS",
+      "Vercel",
+      "Docker",
+      "Supabase"
+    ],
+    "ml": [
+      "TensorFlow",
+      "Scikit-learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn",
+      "OpenCV",
+      "NLP",
+      "LLM",
+      "Cosine Similarity"
+    ]
   }
 }
