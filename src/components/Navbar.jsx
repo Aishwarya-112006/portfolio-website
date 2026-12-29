@@ -21,6 +21,11 @@ const navItems = [
     sectionId: 'contact',
     icon: 'check',
   },
+  {
+  label: 'Dashboard',
+  sectionId: 'dashboard',
+  icon: 'circle',
+},
 ];
 
 const NavIcon = ({ type }) => {
