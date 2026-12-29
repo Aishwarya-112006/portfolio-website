@@ -1,11 +1,12 @@
+
 {
   "lastUpdated": "December 2026",
-  "cgpa": 8.82,
+  "cgpa": "9.30",
   "semesters": [
     { "sem": 1, "sgpa": 9.40 },
     { "sem": 2, "sgpa": 9.32 },
-    { "sem": 3, "sgpa": 8.10 },
-    { "sem": 4, "sgpa": 8.54 },
+    { "sem": 3, "sgpa": 9.01 },
+    { "sem": 4, "sgpa": 9.45 },
     { "sem": 5, "sgpa": null }
   ],
   "timeline": [
@@ -30,14 +31,14 @@
   "goals": [
     { "title": "Qualify GATE 2027", "status": "Preparing" },
     { "title": "Secure a software or AI/ML internship", "status": "Looking" },
-    { "title": "Reach 9+ CGPA", "status": "In progress" }
+    { "title": "Maintain 9+ CGPA", "status": "9.30 now" }
   ],
   "projects": [
-    { "name": "SwasthyaDhrishti", "status": "" },
-    { "name": "SentinelMesh AI", "status": "" },
-    { "name": "Netflix AI Recommender", "status": "" },
-    { "name": "ShopPilot", "status": "" },
-    { "name": "Blockchain-Based Secure File Sharing System", "status": "" },
-    { "name": "Portfolio Website", "status": "" }
+    { "name": "SwasthyaDhrishti", "min": 50, "max": 75 },
+    { "name": "SentinelMesh AI", "min": 50, "max": 75 },
+    { "name": "Netflix AI Recommender", "min": 50, "max": 75 },
+    { "name": "ShopPilot", "min": 50, "max": 75 },
+    { "name": "Blockchain-Based Secure File Sharing System", "min": 50, "max": 75 },
+    { "name": "Portfolio Website", "min": 50, "max": 75 }
   ]
 }
