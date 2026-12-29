@@ -1,0 +1,43 @@
+{
+  "lastUpdated": "December 2026",
+  "cgpa": 8.82,
+  "semesters": [
+    { "sem": 1, "sgpa": 9.40 },
+    { "sem": 2, "sgpa": 9.32 },
+    { "sem": 3, "sgpa": 8.10 },
+    { "sem": 4, "sgpa": 8.54 },
+    { "sem": 5, "sgpa": null }
+  ],
+  "timeline": [
+    { "year": "2022", "title": "Class X (ICSE), St. Mary's School", "detail": "89%" },
+    { "year": "2024", "title": "Class XII (CBSE), Sunbeam Public School", "detail": "80%" },
+    { "year": "2024", "title": "Started B.Tech CSE, IILM University", "detail": "" },
+    { "year": "2028", "title": "Expected graduation", "detail": "" }
+  ],
+  "leetcode": {
+    "solved": 263,
+    "easy": 143,
+    "medium": 103,
+    "hard": 17,
+    "badges": ["50 Days 2026", "100 Days 2026", "SQL"]
+  },
+  "competitions": [
+    { "name": "Hack in Hills '26", "result": "Top 500, Round 1 qualified" },
+    { "name": "DataForge 2026, IIT Kharagpur", "result": "Participant" },
+    { "name": "Code Royale 2026, D'Code NSUT", "result": "Participant" },
+    { "name": "Reverse Pitch Innovation Challenge 2025", "result": "Participant" }
+  ],
+  "goals": [
+    { "title": "Qualify GATE 2027", "status": "Preparing" },
+    { "title": "Secure a software or AI/ML internship", "status": "Looking" },
+    { "title": "Reach 9+ CGPA", "status": "In progress" }
+  ],
+  "projects": [
+    { "name": "SwasthyaDhrishti", "status": "" },
+    { "name": "SentinelMesh AI", "status": "" },
+    { "name": "Netflix AI Recommender", "status": "" },
+    { "name": "ShopPilot", "status": "" },
+    { "name": "Blockchain-Based Secure File Sharing System", "status": "" },
+    { "name": "Portfolio Website", "status": "" }
+  ]
+}
